@@ -144,3 +144,7 @@
   .ep-delay{opacity:0;transform:translateY(6px);transition:opacity 1s ease,transform 1s ease;}
   .ep-delay.show{opacity:1;transform:none;}
   .muteToggle{cursor:pointer;}
+
+  /* Pause, Ton und Einstellungen sitzen jetzt in der gemeinsamen peppigminze-Leiste (pm-kit.js) */
+  #btnPause{display:none !important;}
+  .menu-utils{display:none;}

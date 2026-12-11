@@ -11,7 +11,7 @@
 // "bekommt der Spieler das Update" nicht mehr allein davon ab, ob diese Datei manuell
 // hochgezählt wurde. Icons/Manifest bleiben cache-first (ändern sich praktisch nie,
 // spart Bandbreite).
-const CACHE_NAME = "blackout-cache-v1.7";
+const CACHE_NAME = "blackout-cache-v1.7.1";
 const ASSETS = [
   "./",
   "./index.html",
@@ -24,7 +24,9 @@ const ASSETS = [
   "./js/data.js",
   "./js/leaderboard.js",
   "./js/audio.js",
-  "./js/game.js"
+  "./js/game.js",
+  "./pm-kit.js",
+  "./pm-setup.js"
 ];
 const CACHE_FIRST = [".png", ".jpg", ".jpeg", ".webp", "manifest.json"];
 
