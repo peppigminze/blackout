@@ -148,3 +148,15 @@
   /* Pause, Ton und Einstellungen sitzen jetzt in der gemeinsamen peppigminze-Leiste (pm-kit.js) */
   #btnPause{display:none !important;}
   .menu-utils{display:none;}
+
+  /* Bestenliste: peppigminze-Konto */
+  .lb-account{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);}
+  .lb-account .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+  .lb-account .who{flex:1;font-size:14px;color:var(--text);}
+  .lb-account .who b{color:var(--cyan);}
+  .lb-input{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:#0a1120;color:var(--text);
+    font-size:15px;margin:0 0 10px;user-select:text;-webkit-user-select:text;font-family:inherit;}
+  .lb-input:focus{outline:2px solid var(--cyan);outline-offset:1px;}
+  .lb-msg{font-size:13px;margin:4px 0 10px;min-height:1em;color:var(--muted);}
+  .lb-msg.err{color:var(--danger);}
+  .lb-link{background:none;border:none;color:var(--cyan);font:inherit;font-size:13px;cursor:pointer;padding:4px 0;text-decoration:underline;}

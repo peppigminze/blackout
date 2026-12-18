@@ -11,7 +11,7 @@
 // "bekommt der Spieler das Update" nicht mehr allein davon ab, ob diese Datei manuell
 // hochgezählt wurde. Icons/Manifest bleiben cache-first (ändern sich praktisch nie,
 // spart Bandbreite).
-const CACHE_NAME = "blackout-cache-v1.7.1";
+const CACHE_NAME = "blackout-cache-v1.8.0";
 const ASSETS = [
   "./",
   "./index.html",
@@ -26,6 +26,7 @@ const ASSETS = [
   "./js/audio.js",
   "./js/game.js",
   "./pm-kit.js",
+  "./pm-cloud.js",
   "./pm-setup.js"
 ];
 const CACHE_FIRST = [".png", ".jpg", ".jpeg", ".webp", "manifest.json"];
@@ -47,6 +48,8 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = event.request.url;
+  // Fremde Adressen (Firebase-SDK, Anmeldung, Datenbank) nie über den Service Worker
+  if (new URL(url).origin !== self.location.origin) return;
   const isCacheFirst = CACHE_FIRST.some((suffix) => url.endsWith(suffix));
 
   if (isCacheFirst) {
